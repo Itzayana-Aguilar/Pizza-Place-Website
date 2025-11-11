@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: lightgray url("glass.jpg");
+  color: #372110;
+  font-family: "EB Garamond", serif;
+  font-weight: 500;
+}
+
+/* Main inner body */
+.inner {
+  background-color: #372110;          
+  width: 95%;
+  max-width: 1100px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  padding: 20px 0;
+  color: #222;                            
+}
+
+
+img { 
+  max-width: 100%; 
+  height: auto; 
+  display: block; 
+}
+
+/* Section headings */
+.section-title {
+  padding: 20px;
+  text-align: center;
+  color: #372110;
+  background: lightgray url("marbel.png") center;
+  background-size: cover;
+  font-family: "Kumar One";
+}
+
+.section-stamp {
+  display: none;
+}
+
+/* Headers */
+.header {
+  display: grid;
+  place-items: center;
+  padding: 12px 16px 6px 16px;
+  background: lightgray url("marbel.png");
+  background-size: cover;
+}
+
+.logo {
+  width: 300px;
+}
+
+.site-title {
+  font-family: "Kumar One", serif;       
+  font-size: 36px;
+  color: #372110;
+  text-align: center;
+}
+
+/* Welcome section */
+.welcome {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.25)),
+   url("Welcome.jpg") center/cover no-repeat;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 90%;
+  padding: 100px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+
+.welcome-title {
+  color: #fff;
+  font-family: "Kumar One", serif;
+  font-size: 48px;
+  margin: 0;
+  text-align: center;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.navi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  min-width: 80px;
+  min-height: 48px;
+  background: #894C1F;                   
+  color: #fff;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* Hours */
+.hours .hours-grid {
+  background: lightgray url("paper.jpg");
+  background-size: 100%;
+  width: 70%;
+  margin: 12px auto 0;
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* About */
+.about-image {
+  margin: 12px auto;
+  width: 70%;
+  height: 70%;
+}
+
+.about-card {
+  width: 90%;
+  margin: 12px auto 0;
+  padding: 20px;
+  background: #D5C2AC;                   
+  border-radius: 8px;
+  color: #372110;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Menu */
+.menu .menu-navi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 8px auto 16px;
+  width: 90%;
+}
+
+.menu-section {
+  background: #D5C2AC;               
+  border-radius: 6px;
+  margin: 16px auto;
+  width: 90%;
+  overflow: hidden;
+}
+
+.menu-banner {
+  background: #A7945E;                 
+  color: #610403;                        
+  text-align: center;
+  font-size: 26px;
+  padding: 10px 8px;
+  font-family: "Kumar One";
+}
+
+.menu-body {
+  padding: 20px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.menu-body h3 {
+  margin: 16px 0 6px;
+  font-size: 20px;
+  font-family: "Kumar One";
+  font-weight: 600; 
+}
+
+.menu-body .price {
+  font-weight: 700;
+  margin: 4px 0 10px;
+}
+
+.divider {
+  margin: 18px 0 8px;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.menu-body h3,
+.menu-body h4,
+.menu-body .divider {
+  font-family: "Playfair Display SC";
+}
+
+/* Contact */
+.contact {
+  background-size: 100%;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 8px;
+  padding: 24px;
+  color: #372110;
+}
+
+.contact-title {
+  background: #A7945E;
+  color: #610403;
+  font-family: "Kumar One", serif;
+  text-align: center;
+  font-size: 26px;
+  padding: 10px 8px;
+  border-radius: 6px 6px 0 0;
+  margin: 0;
+}
+
+.contact-grid {
+  background: #D5C2AC;
+  border-radius: 0 0 6px 6px;
+  padding: 24px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.contact-card {
+  background: #fff6ec;
+  border: 2px solid #A7945E;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 10px auto;
+  max-width: 400px;
+  color: #372110;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.contact-card strong {
+  display: block;
+  font-family: "Kumar One", serif;
+  color: #610403;
+  margin-bottom: 6px;
+}
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #894C1F;
+  color: #fff;
+  font-family: "Kumar One", serif;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  opacity: 0.9;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.back-to-top:hover {
+  background-color: #A36A3A;
+  opacity: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
